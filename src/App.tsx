@@ -303,12 +303,16 @@ function Projects() {
           <article className="card" key={group.title}>
             <p className="when">{group.dates}</p>
             <h3>
-              <a href={group.url} target="_blank" rel="noreferrer">
-                {group.title}
-              </a>
+              {group.url ? (
+                <a href={group.url} target="_blank" rel="noreferrer">
+                  {group.title}
+                </a>
+              ) : (
+                group.title
+              )}
             </h3>
             <p className="org">{group.course}</p>
-            {'links' in group && group.links && (
+            {group.links.length > 0 && (
               <p className="repo-links">
                 {group.links.map((link) => (
                   <a key={link.url} href={link.url} target="_blank" rel="noreferrer">

@@ -211,7 +211,7 @@ export const computing = {
       org: 'Part-time student job',
       dates: 'Present',
       points: [
-        'Service under time pressure. Sequence, cleanliness, and a public-facing calm. Not a footnote — it is how the semester is funded.',
+        'Part-time student job used to fund the semester.',
       ],
     },
   ],
@@ -251,7 +251,7 @@ export const computing = {
       title: 'Infrastructure automation lab',
       dates: '2018 – 2019',
       points: [
-        'Jenkins pipelines, Docker on AWS, CloudWatch, and Chef for Linux agents — a structured lab to learn production delivery, not a company role.',
+        'Jenkins pipelines, Docker on AWS, CloudWatch, and Chef for Linux agents.',
       ],
     },
   ],
@@ -270,19 +270,28 @@ export const computing = {
 
 export const personalProjects = {
   manifesto:
-    'Course projects from the University of Florida, Fall 2026: Advanced Data Structures, Analysis of Algorithms, and Distributed Operating System Principles.',
+    'University of Florida coursework from Fall 2026, plus a personal workout app.',
   groups: [
     {
       dates: 'Aug – Sep 2026',
       course: 'Advanced Data Structures (COP 5536)',
       title: 'Job scheduler',
       url: 'https://github.com/PD-PradhyumanShekhawat/ads-job-scheduler',
-      links: [
-        { label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/ads-job-scheduler' },
-      ],
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/ads-job-scheduler' }],
       points: [
-        'C++ job scheduler with a custom AVL tree keyed by job ID and a custom binary max-heap over waiting jobs.',
-        'Supports insertion, extraction, cancellation, priority updates, and a short-job ordering mode, plus status output and final reports.',
+        'C++ scheduler with a custom AVL tree on job ID and a custom max-heap for waiting jobs.',
+        'Insert, extract, cancel, update priority, short-job mode, status output, and final reports.',
+      ],
+    },
+    {
+      dates: 'Aug – Sep 2026',
+      course: 'Advanced Data Structures (COP 5536)',
+      title: 'Huffman coding lab',
+      url: 'https://github.com/PD-PradhyumanShekhawat/advanced-data-structures-lab',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/advanced-data-structures-lab' }],
+      points: [
+        'Huffman tree, min-heap, bit I/O, CRC32, and a small archive format in C++.',
+        'Codec tests plus entropy and runtime benchmarks.',
       ],
     },
     {
@@ -290,44 +299,120 @@ export const personalProjects = {
       course: 'Distributed Operating System Principles (COP 5615)',
       title: 'Bitcoin miner',
       url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-1-bitcoin-miner',
-      links: [
-        { label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-1-bitcoin-miner' },
-      ],
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-1-bitcoin-miner' }],
       points: [
-        'Erlang actor-model miner: a boss process hands SHA-256 search ranges to worker actors on local cores or remote machines.',
-        'Workers return coins whose hashes start with a given number of leading zeroes; includes benchmarks for work-unit size and CPU-to-real-time ratio.',
+        'Erlang actors: a boss hands SHA-256 search ranges to workers on local cores or other machines.',
+        'Finds hashes with a given number of leading zeroes; work-unit and CPU-time benchmarks.',
+      ],
+    },
+    {
+      dates: 'Oct 2026',
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'Gossip simulator',
+      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-2-Gossip-Simulator',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-2-Gossip-Simulator' }],
+      points: [
+        'Gossip and Push-Sum in Erlang on four network topologies.',
+        'Each node is an actor; the coordinator records convergence time and success rate.',
       ],
     },
     {
       dates: 'Oct – Nov 2026',
-      course: 'DOSP · Analysis of Algorithms (COT 5405)',
-      title: 'Gossip simulator, graph algorithms, greedy scheduling, and FFT',
-      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-2-Gossip-Simulator',
-      links: [
-        { label: 'Gossip simulator', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-2-Gossip-Simulator' },
-        { label: 'Graph algorithms', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-graph-algorithm' },
-        { label: 'Greedy & FFT', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-project1' },
-      ],
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'Pastry overlay',
+      url: '',
+      links: [],
       points: [
-        'Gossip and Push-Sum on Erlang actors across four topologies, with convergence time and success-rate experiments.',
-        'Graph algorithms (connected components, cycle detection, shortest paths) plus a NASA HIRENASD mesh bonus of about 5.7 million vertices.',
-        'Greedy earliest-finish-time scheduling of non-overlapping antenna intervals, and a radix-2 Cooley–Tukey FFT on vibration samples.',
+        'Erlang Pastry DHT: 128-bit IDs, routing tables, leaf sets, join, and closest-key lookup.',
+        'PUT/GET object store with replication, hop counts, and experiments from 100 to 1,000 peers, including node-failure cases.',
+      ],
+    },
+    {
+      dates: 'Oct 2026',
+      course: 'Analysis of Algorithms (COT 5405)',
+      title: 'Graph algorithms',
+      url: 'https://github.com/PD-PradhyumanShekhawat/AOA-graph-algorithm',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-graph-algorithm' }],
+      points: [
+        'Connected components, cycle detection, and shortest paths on adjacency lists.',
+        'Bonus: NASA HIRENASD mesh, about 5.7 million vertices after deduplication.',
+      ],
+    },
+    {
+      dates: 'Oct – Nov 2026',
+      course: 'Analysis of Algorithms (COT 5405)',
+      title: 'Greedy scheduling and FFT',
+      url: 'https://github.com/PD-PradhyumanShekhawat/AOA-project1',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-project1' }],
+      points: [
+        'Earliest-finish-time greedy selection of non-overlapping antenna intervals.',
+        'Radix-2 Cooley–Tukey FFT on sampled vibration data.',
       ],
     },
     {
       dates: 'Nov – Dec 2026',
-      course: 'AOA · DOSP',
-      title: 'Network flow, bin packing, and Reddit clone',
+      course: 'Analysis of Algorithms (COT 5405)',
+      title: 'Network flow and bin packing',
       url: 'https://github.com/PD-PradhyumanShekhawat/AOA-DP-problem',
-      links: [
-        { label: 'Network flow & packing', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-DP-problem' },
-        { label: 'Reddit engine', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone' },
-        { label: 'Reddit REST', url: 'https://github.com/PD-PradhyumanShekhawat/project4.2' },
-      ],
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-DP-problem' }],
       points: [
-        'Dinic maximum flow for a water-distribution network (super-source/sink for supply and demand), and First Fit Decreasing bin packing for cloud workloads.',
-        'Erlang Reddit-like engine: accounts, subreddits, posts, nested comments, votes/karma, DMs, and Zipf-distributed membership in the simulator (62 EUnit tests).',
-        'Part II adds a REST client/server layer over the same engine.',
+        'Dinic maximum flow for a water-distribution network with supply and demand limits.',
+        'First Fit Decreasing packing of cloud workloads onto fixed-capacity servers.',
+      ],
+    },
+    {
+      dates: 'Nov 2026',
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'Reddit clone — engine and simulator',
+      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone' }],
+      points: [
+        'Erlang engine for accounts, subreddits, posts, nested comments, votes, karma, and DMs.',
+        'Client simulator with Zipf membership; 62 EUnit tests.',
+      ],
+    },
+    {
+      dates: 'Nov – Dec 2026',
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'Reddit clone — REST layer',
+      url: 'https://github.com/PD-PradhyumanShekhawat/project4.2',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/project4.2' }],
+      points: [
+        'REST client and server over the Reddit engine.',
+        'HTTP access to the same accounts, posts, and feeds from Project 4.1.',
+      ],
+    },
+    {
+      dates: 'Oct 2026',
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'Bully leader election',
+      url: 'https://github.com/PD-PradhyumanShekhawat/COP5615-Weekly-assignment-8',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/COP5615-Weekly-assignment-8' }],
+      points: [
+        'Bully election in Erlang: higher IDs contest, the highest live process becomes coordinator.',
+        'Tests cover failed processes, different initiators, and the all-failed case.',
+      ],
+    },
+    {
+      dates: 'Nov 2026',
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'HMAC API authentication',
+      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-weekly-assignment-13',
+      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-weekly-assignment-13' }],
+      points: [
+        'HMAC-SHA256 request signing in Erlang, with timestamps, nonces, and replay checks.',
+        'Per-client rate limit; invalid MACs still count toward the window.',
+      ],
+    },
+    {
+      dates: '2026',
+      course: 'Personal',
+      title: 'STÕN Fitness',
+      url: '',
+      links: [],
+      points: [
+        'Local-first workout tracker: accounts, exercise library, routines, live logging, history, and a PWA shell.',
+        'Node.js and SQLite, no paid APIs; Docker image for local or LAN use.',
       ],
     },
   ],
