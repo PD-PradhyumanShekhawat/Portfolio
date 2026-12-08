@@ -162,6 +162,17 @@ function Space() {
       <OrbitField accent="#8ec8d4" />
       <p className="manifesto">{space.manifesto}</p>
       <article className="card featured">
+        <p className="when">{space.thesis.dates}</p>
+        <h3>{space.thesis.title}</h3>
+        <p className="org">{space.thesis.org}</p>
+        <p>{space.thesis.abstract}</p>
+        <ul>
+          {space.thesis.results.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
+      </article>
+      <article className="card featured">
         <p className="when">{space.astra.dates}</p>
         <h3>{space.astra.title}</h3>
         <p className="org">
@@ -201,18 +212,6 @@ function Space() {
           {space.channel.label}
         </a>
       </p>
-      <article className="card featured">
-        <p className="when">{space.thesis.dates}</p>
-        <h3>{space.thesis.title}</h3>
-        <p className="org">{space.thesis.org}</p>
-        <p className="supervisors">{space.thesis.supervisors}</p>
-        <p>{space.thesis.abstract}</p>
-        <ul>
-          {space.thesis.results.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
-      </article>
       <div className="grid">
         {space.roles.map((role) => (
           <article className="card" key={role.org + role.title}>

@@ -106,13 +106,12 @@ export const space = {
     title: 'Design and Simulation of an Orbit Control System',
     org: 'German Aerospace Center (DLR) · University of Bremen',
     dates: 'Sep 2023 – Jul 2024',
-    supervisors: 'Dr.-Ing. Stephan Theil · second reviewer Dr.-Ing. Benny Rievers',
     abstract:
       'Station-keeping for LEO under realistic GNSS, thruster, and dynamics error. Functional models in Scilab/Xcos for positioning, orbit determination, and electric propulsion. Gain-scheduled LQR versus Clohessy–Wiltshire guidance. Monte Carlo maps of accuracy, Δv, and thruster chatter — including initial state errors up to 2,500 m and control intervals from 10–2,000 s.',
     results: [
       '6-DoF satellite library with J2, fuel burn, and frame hops; reported < 5 m RMS versus Vallado on the validation cases used.',
       '500-run Monte Carlo; Δt–Δv Pareto for the two controllers.',
-      'Vectorized the run (about 18 → 3 min) and dockerized the pipeline for one-command reproduction.',
+      'Python and C++ modules for maneuver execution, data processing, and validation against the simulation framework.',
       'ECSS-minded report: assumptions, test cases, traces — written to be reviewed, not merely submitted.',
     ],
   },
@@ -140,9 +139,9 @@ export const space = {
       note: 'Hot-fire campaign toward a 10-second hybrid burn.',
     },
     {
-      id: 'lLe5dHLq9EU',
-      title: 'All KARMA Hot Fires — Campaign 1',
-      note: 'Compiled hot-fire tests of the KARMA engine.',
+      id: '2DTNsmQzpNc',
+      title: 'Hot Fire Testing KARMA',
+      note: 'KARMA hybrid hot-fire testing at ASTRA Bremen.',
     },
   ],
   channel: {
