@@ -77,9 +77,18 @@ export default function App() {
             Architect – Associate.
           </p>
           <ul className="signals">
-            <li>M.Sc. Computer Science, University of Florida, Gainesville, Florida, US</li>
-            <li>M.Sc. Space Engineering, University of Bremen / DLR, Bremen, Germany</li>
-            <li>B.Tech. Mechanical Engineering, Sikkim Manipal University, Sikkim, India</li>
+            <li>
+              <strong>M.Sc. Computer Science</strong>, University of Florida,
+              Gainesville, Florida, US
+            </li>
+            <li>
+              <strong>M.Sc. Space Engineering</strong>, University of Bremen / DLR,
+              Bremen, Germany
+            </li>
+            <li>
+              <strong>B.Tech. Mechanical Engineering</strong>, Sikkim Manipal
+              University, Sikkim, India
+            </li>
             <li>AWS Certified Solutions Architect – Associate, Feb 2025</li>
           </ul>
           <h3 className="subhead cover-sub">Timeline</h3>
