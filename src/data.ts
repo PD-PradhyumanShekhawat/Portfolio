@@ -1,4 +1,4 @@
-export type ChamberId = 'mechanical' | 'space' | 'computing' | 'fitness' | 'archive'
+export type ChamberId = 'computing' | 'space' | 'mechanical' | 'projects'
 
 export const chambers: {
   id: ChamberId
@@ -6,11 +6,10 @@ export const chambers: {
   index: string
   kicker: string
 }[] = [
-  { id: 'computing', tab: 'Computing', index: '01', kicker: 'University of Florida' },
-  { id: 'space', tab: 'Space', index: '02', kicker: 'DLR · University of Bremen' },
-  { id: 'mechanical', tab: 'Mechanical', index: '03', kicker: 'Design, analysis, production' },
-  { id: 'fitness', tab: 'Fitness', index: '04', kicker: 'Strength training' },
-  { id: 'archive', tab: 'Archive', index: '05', kicker: 'Timeline' },
+  { id: 'computing', tab: 'Computer Science', index: '01', kicker: 'University of Florida' },
+  { id: 'space', tab: 'Space Engineering', index: '02', kicker: 'DLR · University of Bremen' },
+  { id: 'mechanical', tab: 'Mechanical Engineering', index: '03', kicker: 'Design, analysis, production' },
+  { id: 'projects', tab: 'Personal Projects', index: '04', kicker: 'ADS · AOA · DOSP' },
 ]
 
 export const profile = {
@@ -18,7 +17,7 @@ export const profile = {
   short: 'Pradhyuman',
   monogram: 'PSS',
   location: 'Gainesville, Florida',
-  now: 'M.S. Computer Science, University of Florida · barista (part-time)',
+  now: 'M.Sc. Computer Science, University of Florida · barista (part-time)',
   phones: [{ label: 'US', value: '+1 352-328-0589' }],
   emails: [{ label: 'Email', value: 'pradhyuman.mailme@gmail.com' }],
   linkedin: 'https://www.linkedin.com/in/pradhyuman-shekhawat',
@@ -33,7 +32,7 @@ export const education = [
   {
     school: 'University of Florida',
     place: 'Gainesville, FL',
-    credential: 'M.S. Computer Science',
+    credential: 'M.Sc. Computer Science',
     dates: 'Aug 2026 – Present',
     notes: 'Advanced Data Structures · Analysis of Algorithms · Distributed Operating System Principles',
   },
@@ -164,10 +163,10 @@ export const space = {
 
 export const computing = {
   manifesto:
-    'M.S. Computer Science at the University of Florida (in progress). Coursework in data structures, algorithms, and distributed operating systems. Independent projects in cloud architecture, CI/CD, and infrastructure as code. AWS Certified Solutions Architect – Associate.',
+    'M.Sc. Computer Science at the University of Florida (in progress). Coursework in advanced data structures, analysis of algorithms, and distributed operating system principles. Independent projects in cloud architecture, CI/CD, and infrastructure as code. AWS Certified Solutions Architect – Associate.',
   now: [
     {
-      title: 'M.S. Computer Science',
+      title: 'M.Sc. Computer Science',
       org: 'University of Florida',
       dates: 'Aug 2026 – Present',
       points: [
@@ -237,6 +236,71 @@ export const computing = {
   },
 }
 
+export const personalProjects = {
+  manifesto:
+    'Course projects from the University of Florida, Fall 2026: Advanced Data Structures, Analysis of Algorithms, and Distributed Operating System Principles.',
+  groups: [
+    {
+      dates: 'Aug – Sep 2026',
+      course: 'Advanced Data Structures (COP 5536)',
+      title: 'Job scheduler',
+      url: 'https://github.com/PD-PradhyumanShekhawat/ads-job-scheduler',
+      links: [
+        { label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/ads-job-scheduler' },
+      ],
+      points: [
+        'C++ job scheduler with a custom AVL tree keyed by job ID and a custom binary max-heap over waiting jobs.',
+        'Supports insertion, extraction, cancellation, priority updates, and a short-job ordering mode, plus status output and final reports.',
+      ],
+    },
+    {
+      dates: 'Sep – Oct 2026',
+      course: 'Distributed Operating System Principles (COP 5615)',
+      title: 'Bitcoin miner',
+      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-1-bitcoin-miner',
+      links: [
+        { label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-1-bitcoin-miner' },
+      ],
+      points: [
+        'Erlang actor-model miner: a boss process hands SHA-256 search ranges to worker actors on local cores or remote machines.',
+        'Workers return coins whose hashes start with a given number of leading zeroes; includes benchmarks for work-unit size and CPU-to-real-time ratio.',
+      ],
+    },
+    {
+      dates: 'Oct – Nov 2026',
+      course: 'DOSP · Analysis of Algorithms (COT 5405)',
+      title: 'Gossip simulator, graph algorithms, greedy scheduling, and FFT',
+      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-2-Gossip-Simulator',
+      links: [
+        { label: 'Gossip simulator', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-2-Gossip-Simulator' },
+        { label: 'Graph algorithms', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-graph-algorithm' },
+        { label: 'Greedy & FFT', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-project1' },
+      ],
+      points: [
+        'Gossip and Push-Sum on Erlang actors across four topologies, with convergence time and success-rate experiments.',
+        'Graph algorithms (connected components, cycle detection, shortest paths) plus a NASA HIRENASD mesh bonus of about 5.7 million vertices.',
+        'Greedy earliest-finish-time scheduling of non-overlapping antenna intervals, and a radix-2 Cooley–Tukey FFT on vibration samples.',
+      ],
+    },
+    {
+      dates: 'Nov – Dec 2026',
+      course: 'AOA · DOSP',
+      title: 'Network flow, bin packing, and Reddit clone',
+      url: 'https://github.com/PD-PradhyumanShekhawat/AOA-DP-problem',
+      links: [
+        { label: 'Network flow & packing', url: 'https://github.com/PD-PradhyumanShekhawat/AOA-DP-problem' },
+        { label: 'Reddit engine', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone' },
+        { label: 'Reddit REST', url: 'https://github.com/PD-PradhyumanShekhawat/project4.2' },
+      ],
+      points: [
+        'Dinic maximum flow for a water-distribution network (super-source/sink for supply and demand), and First Fit Decreasing bin packing for cloud workloads.',
+        'Erlang Reddit-like engine: accounts, subreddits, posts, nested comments, votes/karma, DMs, and Zipf-distributed membership in the simulator (62 EUnit tests).',
+        'Part II adds a REST client/server layer over the same engine.',
+      ],
+    },
+  ],
+}
+
 export const fitness = {
   manifesto:
     'Current training is strength work. Running and swimming were earlier endurance sports.',
@@ -286,7 +350,7 @@ export const archive = {
     },
   ],
   timeline: [
-    { dates: 'Aug 2026 –', title: 'M.S. Computer Science', org: 'University of Florida' },
+    { dates: 'Aug 2026 –', title: 'M.Sc. Computer Science', org: 'University of Florida' },
     { dates: 'Present', title: 'Barista (part-time)', org: 'Student job, Gainesville' },
     { dates: 'Sep 2025 – Aug 2026', title: 'Production Quality Engineer & Group Coordinator', org: 'Mercedes-Benz, Bremen' },
     { dates: 'Feb 2025', title: 'AWS Solutions Architect – Associate', org: 'Certification (valid to Feb 2028)' },

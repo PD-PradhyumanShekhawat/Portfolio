@@ -83,15 +83,9 @@ a {
     #090c0a;
 }
 
-.chamber-fitness {
+.chamber-projects {
   background:
-    radial-gradient(800px 500px at 100% 0%, rgba(224, 122, 69, 0.14), transparent 48%),
-    #120c09;
-}
-
-.chamber-archive {
-  background:
-    radial-gradient(900px 500px at 50% -20%, rgba(203, 185, 154, 0.12), transparent 50%),
+    radial-gradient(800px 500px at 100% 0%, rgba(203, 185, 154, 0.12), transparent 48%),
     #100e0a;
 }
 
@@ -151,14 +145,6 @@ a {
   overflow: auto;
 }
 
-.cover {
-  padding: 2.4rem 1.8rem 2rem 2.2rem;
-  border-right: 1px solid var(--line);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-
 .kicker {
   font-family: var(--mono);
   font-size: 0.68rem;
@@ -206,6 +192,45 @@ h1 .family {
   line-height: 1.45;
   letter-spacing: 0.02em;
   color: var(--mute);
+}
+
+.cover-sub {
+  margin: 1.6rem 0 0.6rem;
+  font-size: 1.15rem;
+}
+
+.cover-timeline {
+  margin: 0 0 1.2rem;
+}
+
+.cover-timeline li {
+  grid-template-columns: 1fr;
+  padding: 0.5rem 0 0.5rem 1rem;
+}
+
+.cover-timeline .org {
+  grid-column: 1;
+}
+
+.repo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+  margin: 0 0 0.8rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+}
+
+.repo-links a,
+.card h3 a {
+  color: var(--brass);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(212, 181, 106, 0.35);
+}
+
+.card h3 a:hover,
+.repo-links a:hover {
+  color: var(--paper);
 }
 
 .dossier {
@@ -473,8 +498,8 @@ h1 .family {
 
 .rail {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.4rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
   padding: 0 0.8rem 0.55rem;
   align-items: end;
   z-index: 3;
@@ -482,40 +507,44 @@ h1 .family {
 
 .tab {
   appearance: none;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(239, 230, 214, 0.28);
   border-bottom: 0;
-  background: #141210;
-  color: var(--paper-dim);
-  min-height: 4.4rem;
-  padding: 0.7rem 0.7rem 0.85rem;
+  background: #1f1c18;
+  color: var(--paper);
+  min-height: 6.2rem;
+  padding: 0.85rem 0.9rem 1rem;
   text-align: left;
   cursor: pointer;
-  clip-path: polygon(8% 0, 92% 0, 100% 18%, 100% 100%, 0 100%, 0 18%);
+  clip-path: polygon(6% 0, 94% 0, 100% 16%, 100% 100%, 0 100%, 0 16%);
   transition: transform 220ms ease, background 220ms ease, color 220ms ease;
 }
 
 .tab:hover {
-  transform: translateY(-4px);
+  transform: translateY(-6px);
   color: var(--paper);
+  background: #2a2620;
 }
 
 .tab.is-open {
-  transform: translateY(-10px);
+  transform: translateY(-12px);
   color: var(--ink);
-  min-height: 5.1rem;
+  min-height: 7rem;
 }
 
 .tab-index {
   display: block;
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: 0.72rem;
   letter-spacing: 0.16em;
-  opacity: 0.7;
+  opacity: 0.8;
+  margin-bottom: 0.2rem;
 }
 
 .tab-name {
   font-family: var(--serif);
-  font-size: 1.25rem;
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  line-height: 1.12;
+  display: block;
 }
 
 .tab-mechanical.is-open {
@@ -527,10 +556,7 @@ h1 .family {
 .tab-computing.is-open {
   background: var(--code);
 }
-.tab-fitness.is-open {
-  background: var(--iron);
-}
-.tab-archive.is-open {
+.tab-projects.is-open {
   background: var(--arch);
 }
 
@@ -548,7 +574,7 @@ h1 .family {
     border-right: 0;
     border-bottom: 1px solid var(--line);
     padding: 2rem 1.2rem 1.4rem;
-    max-height: 42vh;
+    max-height: 48vh;
   }
 
   .edu,
@@ -566,7 +592,7 @@ h1 .family {
 
   .rail {
     overflow-x: auto;
-    grid-template-columns: repeat(5, minmax(8.5rem, 1fr));
+    grid-template-columns: repeat(4, minmax(9.5rem, 1fr));
   }
 
   .orbit-field {

@@ -4,9 +4,8 @@ import {
   archive,
   chambers,
   computing,
-  education,
-  fitness,
   mechanical,
+  personalProjects,
   profile,
   space,
   type ChamberId,
@@ -37,7 +36,7 @@ export default function App() {
     const onKey = (event: KeyboardEvent) => {
       if (['INPUT', 'TEXTAREA'].includes((event.target as HTMLElement).tagName)) return
       const n = Number(event.key)
-      if (n >= 1 && n <= 5) {
+      if (n >= 1 && n <= ids.length) {
         open(ids[n - 1])
       }
     }
@@ -73,16 +72,26 @@ export default function App() {
             <span className="family">{profile.name.split(' ').slice(1).join(' ')}</span>
           </h1>
           <p className="lede">
-            M.S. Computer Science student at the University of Florida. Background in
+            M.Sc. Computer Science student at the University of Florida. Background in
             space engineering and mechanical engineering. AWS Certified Solutions
             Architect – Associate.
           </p>
           <ul className="signals">
-            <li>M.S. Computer Science, University of Florida, Gainesville, Florida, US</li>
+            <li>M.Sc. Computer Science, University of Florida, Gainesville, Florida, US</li>
             <li>M.Sc. Space Engineering, University of Bremen / DLR, Bremen, Germany</li>
             <li>B.Tech. Mechanical Engineering, Sikkim Manipal University, Sikkim, India</li>
             <li>AWS Certified Solutions Architect – Associate, Feb 2025</li>
           </ul>
+          <h3 className="subhead cover-sub">Timeline</h3>
+          <ol className="timeline cover-timeline">
+            {archive.timeline.map((row) => (
+              <li key={row.dates + row.title}>
+                <span className="when">{row.dates}</span>
+                <strong>{row.title}</strong>
+                <span className="org">{row.org}</span>
+              </li>
+            ))}
+          </ol>
         </section>
 
         <section className="dossier" aria-labelledby="chamber-title">
@@ -96,12 +105,11 @@ export default function App() {
           {chamber === 'mechanical' && <Mechanical />}
           {chamber === 'space' && <Space />}
           {chamber === 'computing' && <Computing />}
-          {chamber === 'fitness' && <Fitness />}
-          {chamber === 'archive' && <Archive />}
+          {chamber === 'projects' && <Projects />}
         </section>
       </main>
 
-      <nav className="rail" aria-label="Chambers">
+      <nav className="rail" aria-label="Sections">
         {chambers.map((item) => (
           <button
             key={item.id}
@@ -247,109 +255,37 @@ function Computing() {
   )
 }
 
-function Fitness() {
-  return (
-    <div className="panel fitness-panel">
-      <p className="manifesto">{fitness.manifesto}</p>
-      <div className="plates" aria-hidden="true">
-        <i />
-        <i />
-        <i />
-        <b />
-        <i />
-        <i />
-        <i />
-      </div>
-      <div className="grid three">
-        {fitness.disciplines.map((d) => (
-          <article className="card" key={d.name}>
-            <p className="when">{d.status}</p>
-            <h3>{d.name}</h3>
-            <p>{d.copy}</p>
-          </article>
-        ))}
-      </div>
-      <ul className="creed">
-        {fitness.creed.map((c) => (
-          <li key={c}>{c}</li>
-        ))}
-      </ul>
-    </div>
-  )
-}
-
-function Archive() {
+function Projects() {
   return (
     <div className="panel">
-      <p className="manifesto">{archive.manifesto}</p>
-      <h3 className="subhead">Part-time jobs</h3>
+      <p className="manifesto">{personalProjects.manifesto}</p>
       <div className="grid">
-        {archive.jobs.map((job) => (
-          <article className="card" key={job.org}>
-            <p className="when">{job.dates}</p>
-            <h3>{job.title}</h3>
-            <p className="org">{job.org}</p>
+        {personalProjects.groups.map((group) => (
+          <article className="card" key={group.title}>
+            <p className="when">{group.dates}</p>
+            <h3>
+              <a href={group.url} target="_blank" rel="noreferrer">
+                {group.title}
+              </a>
+            </h3>
+            <p className="org">{group.course}</p>
+            {'links' in group && group.links && (
+              <p className="repo-links">
+                {group.links.map((link) => (
+                  <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
+                    {link.label}
+                  </a>
+                ))}
+              </p>
+            )}
             <ul>
-              {job.points.map((p) => (
+              {group.points.map((p) => (
                 <li key={p}>{p}</li>
               ))}
             </ul>
           </article>
         ))}
       </div>
-      <h3 className="subhead">Timeline</h3>
-      <ol className="timeline">
-        {archive.timeline.map((row) => (
-          <li key={row.dates + row.title}>
-            <span className="when">{row.dates}</span>
-            <strong>{row.title}</strong>
-            <span className="org">{row.org}</span>
-          </li>
-        ))}
-      </ol>
-      <div className="edu">
-        {education.map((e) => (
-          <article className="card" key={e.school}>
-            <p className="when">{e.dates}</p>
-            <h3>{e.credential}</h3>
-            <p className="org">
-              {e.school} · {e.place}
-            </p>
-            <p>{e.notes}</p>
-          </article>
-        ))}
-      </div>
-      <ul className="notes">
-        {archive.notes.map((n) => (
-          <li key={n}>{n}</li>
-        ))}
-      </ul>
-      <footer className="colophon">
-        <div>
-          {profile.emails.map((e) => (
-            <a key={e.value} href={`mailto:${e.value}`}>
-              {e.value}
-            </a>
-          ))}
-        </div>
-        <div>
-          {profile.phones.map((p) => (
-            <span key={p.value}>
-              {p.label} {p.value}
-            </span>
-          ))}
-        </div>
-        <div>
-          {profile.languages.map((l) => (
-            <span key={l.name}>
-              {l.name} · {l.level}
-            </span>
-          ))}
-        </div>
-        <a href={profile.linkedin} target="_blank" rel="noreferrer">
-          LinkedIn
-        </a>
-      </footer>
     </div>
   )
 }
