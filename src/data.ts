@@ -361,47 +361,17 @@ export const personalProjects = {
       ],
     },
     {
-      dates: 'Nov 2026',
-      course: 'Distributed Operating System Principles (COP 5615)',
-      title: 'Reddit clone — engine and simulator',
-      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone',
-      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone' }],
-      points: [
-        'Erlang engine for accounts, subreddits, posts, nested comments, votes, karma, and DMs.',
-        'Client simulator with Zipf membership; 62 EUnit tests.',
-      ],
-    },
-    {
       dates: 'Nov – Dec 2026',
       course: 'Distributed Operating System Principles (COP 5615)',
-      title: 'Reddit clone — REST layer',
-      url: 'https://github.com/PD-PradhyumanShekhawat/project4.2',
-      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/project4.2' }],
-      points: [
-        'REST client and server over the Reddit engine.',
-        'HTTP access to the same accounts, posts, and feeds from Project 4.1.',
+      title: 'Reddit clone',
+      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone',
+      links: [
+        { label: 'Engine', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-Project-4.1-Reddit_Clone' },
+        { label: 'REST layer', url: 'https://github.com/PD-PradhyumanShekhawat/project4.2' },
       ],
-    },
-    {
-      dates: 'Oct 2026',
-      course: 'Distributed Operating System Principles (COP 5615)',
-      title: 'Bully leader election',
-      url: 'https://github.com/PD-PradhyumanShekhawat/COP5615-Weekly-assignment-8',
-      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/COP5615-Weekly-assignment-8' }],
       points: [
-        'Bully election in Erlang: higher IDs contest, the highest live process becomes coordinator.',
-        'Tests cover failed processes, different initiators, and the all-failed case.',
-      ],
-    },
-    {
-      dates: 'Nov 2026',
-      course: 'Distributed Operating System Principles (COP 5615)',
-      title: 'HMAC API authentication',
-      url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-weekly-assignment-13',
-      links: [{ label: 'Repository', url: 'https://github.com/PD-PradhyumanShekhawat/DOSP-weekly-assignment-13' }],
-      points: [
-        'HMAC-SHA256 request signing in Erlang, with timestamps, nonces, and replay checks.',
-        'Per-client rate limit; invalid MACs still count toward the window.',
+        'Erlang engine for accounts, subreddits, posts, nested comments, votes, karma, and DMs, with a Zipf client simulator.',
+        'REST client and server on top of the same engine.',
       ],
     },
     {
