@@ -73,15 +73,15 @@ export default function App() {
             <span className="family">{profile.name.split(' ').slice(1).join(' ')}</span>
           </h1>
           <p className="lede">
-            M.S. Computer Science student at the University of Florida. M.Sc. Space
-            Engineering (University of Bremen / DLR). B.Tech. Mechanical Engineering.
-            AWS Certified Solutions Architect – Associate.
+            M.S. Computer Science student at the University of Florida. Background in
+            space engineering and mechanical engineering. AWS Certified Solutions
+            Architect – Associate.
           </p>
           <ul className="signals">
-            <li>B.Tech Mechanical · Sikkim Manipal</li>
-            <li>M.Sc. Space Engineering · Bremen / DLR</li>
-            <li>M.S. Computer Science · Florida</li>
-            <li>AWS SAA · Feb 2025</li>
+            <li>M.S. Computer Science, University of Florida, Gainesville, Florida, US</li>
+            <li>M.Sc. Space Engineering, University of Bremen / DLR, Bremen, Germany</li>
+            <li>B.Tech. Mechanical Engineering, Sikkim Manipal University, Sikkim, India</li>
+            <li>AWS Certified Solutions Architect – Associate, Feb 2025</li>
           </ul>
         </section>
 
