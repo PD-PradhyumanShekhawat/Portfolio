@@ -101,7 +101,7 @@ export const mechanical = {
 
 export const space = {
   manifesto:
-    'M.Sc. Space Engineering. Master’s thesis at DLR on LEO station-keeping: GNSS and thruster models, LQR and Clohessy–Wiltshire controllers, and Monte Carlo checks of accuracy and propellant use. Earlier work includes CubeSat configuration and reaction-wheel magnetics.',
+    'M.Sc. Space Engineering. Master’s thesis at DLR on LEO station-keeping, plus hybrid-rocket hardware at Astra Bremen e.V.: oxidizer tank, injector, CFRP, and hot-fire support. Earlier work includes CubeSat configuration and reaction-wheel magnetics.',
   thesis: {
     title: 'Design and Simulation of an Orbit Control System',
     org: 'German Aerospace Center (DLR) · University of Bremen',
@@ -115,6 +115,39 @@ export const space = {
       'Vectorized the run (about 18 → 3 min) and dockerized the pipeline for one-command reproduction.',
       'ECSS-minded report: assumptions, test cases, traces — written to be reviewed, not merely submitted.',
     ],
+  },
+  astra: {
+    org: 'Astra Bremen e.V.',
+    place: 'Bremen, Germany',
+    title: 'Structural Design & Simulation Engineer',
+    dates: 'Jun 2022 – Apr 2024',
+    points: [
+      'Designed an oxidizer tank for ~90 bar (ASME-oriented), then lived with it through leak and pressure tests.',
+      'Cut injector-plate mass by about 50% with transient FEA in ANSYS / HyperWorks without giving up the duty cycle.',
+      'Structural and thermal work on chamber liner, nozzle, and injector; CFRP chambers and tanks by filament winding; fiberglass nosecone.',
+      'Hot-fire support on the KARMA hybrid: ~3.2 kN thrust, 32 bar chamber, 61 bar oxidizer, 8-second burn. NCR discussions, not just plots.',
+    ],
+  },
+  videos: [
+    {
+      id: 'L6nsRWGhqtA',
+      title: 'A Day in the Life of the ASTRA Team',
+      note: 'Workshop and campaign footage from the ASTRA Bremen channel.',
+    },
+    {
+      id: 'EGUFQF3Adtk',
+      title: 'Does the KARMA engine finally work? The 10 s burn',
+      note: 'Hot-fire campaign toward a 10-second hybrid burn.',
+    },
+    {
+      id: 'lLe5dHLq9EU',
+      title: 'All KARMA Hot Fires — Campaign 1',
+      note: 'Compiled hot-fire tests of the KARMA engine.',
+    },
+  ],
+  channel: {
+    label: 'ASTRA Bremen on YouTube',
+    url: 'https://www.youtube.com/@ASTRABremen/videos',
   },
   roles: [
     {

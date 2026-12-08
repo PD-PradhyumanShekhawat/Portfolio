@@ -162,6 +162,46 @@ function Space() {
       <OrbitField accent="#8ec8d4" />
       <p className="manifesto">{space.manifesto}</p>
       <article className="card featured">
+        <p className="when">{space.astra.dates}</p>
+        <h3>{space.astra.title}</h3>
+        <p className="org">
+          {space.astra.org} · {space.astra.place}
+        </p>
+        <ul>
+          {space.astra.points.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
+      </article>
+      <h3 className="subhead">Hot-fire and workshop video</h3>
+      <div className="video-grid">
+        {space.videos.map((video) => (
+          <a
+            key={video.id}
+            className="video-card"
+            href={`https://www.youtube.com/watch?v=${video.id}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span className="video-thumb">
+              <img
+                src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
+                alt=""
+              />
+              <span className="play" aria-hidden="true" />
+            </span>
+            <span className="video-title">{video.title}</span>
+            <span className="org">{video.note}</span>
+          </a>
+        ))}
+      </div>
+      <p className="channel-link">
+        More from the team:{' '}
+        <a href={space.channel.url} target="_blank" rel="noreferrer">
+          {space.channel.label}
+        </a>
+      </p>
+      <article className="card featured">
         <p className="when">{space.thesis.dates}</p>
         <h3>{space.thesis.title}</h3>
         <p className="org">{space.thesis.org}</p>
