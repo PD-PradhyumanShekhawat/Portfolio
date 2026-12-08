@@ -17,7 +17,7 @@ export const profile = {
   short: 'Pradhyuman',
   monogram: 'PSS',
   location: 'Gainesville, Florida',
-  now: 'M.Sc. Computer Science, University of Florida · barista (part-time)',
+  now: 'M.Sc. Computer Science, University of Florida',
   phones: [{ label: 'US', value: '+1 352-328-0589' }],
   emails: [{ label: 'Email', value: 'pradhyuman.mailme@gmail.com' }],
   linkedin: 'https://www.linkedin.com/in/pradhyuman-shekhawat',
